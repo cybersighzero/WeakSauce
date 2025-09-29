@@ -5,7 +5,7 @@ WeakSauce is a lightweight Python tool that evaluates password strength, checks 
 
 ---
 
-## 🚀 Features
+## Features
 - Detects weak and commonly used passwords via a blacklist
 - Evaluates password length and character variety (uppercase, lowercase, numbers, symbols)
 - Provides real-time feedback and suggestions to improve password strength
@@ -14,8 +14,31 @@ WeakSauce is a lightweight Python tool that evaluates password strength, checks 
 
 ---
 
-## 🛠️ Installation
-Clone the repository:
+## Usage
+Run the script in your terminal:
+
 ```bash
-git clone https://github.com/cybersighzero/WeakSauce.git
-cd WeakSauce
+python weaksauce.py
+
+```
+- Enter a password to check its strength
+- Type e or E to exi
+
+---
+
+## Skills Demonstrated
+
+- Python scripting
+- Regex for pattern matching
+- Cybersecurity fundamentals (password hygiene)
+- Secure CLI input (getpass)
+- Problem-solving & user feedback design
+
+---
+
+## Disclaimer
+
+This project is for educational purposes only and not intended for real-world password management.
+
+
+
