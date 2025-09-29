@@ -47,5 +47,5 @@ This project is for educational purposes only and not intended for real-world pa
 **Pratima Narang**  
 [@cybersighzero](https://github.com/cybersighzero)
 
-Feedback or ideas? Drop an [issue](https://github.com/cybersighzero/Caesar-Cipher/issues) or submit a pull request!
+Feedback or ideas? Drop an [issue](https://github.com/cybersighzero/WeakSauce/issues) or submit a pull request!
 
