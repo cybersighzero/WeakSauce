@@ -40,5 +40,12 @@ python weaksauce.py
 
 This project is for educational purposes only and not intended for real-world password management.
 
+---
 
+## Created By
+
+**Pratima Narang**  
+[@cybersighzero](https://github.com/cybersighzero)
+
+Feedback or ideas? Drop an [issue](https://github.com/cybersighzero/Caesar-Cipher/issues) or submit a pull request!
 
